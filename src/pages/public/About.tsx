@@ -101,7 +101,7 @@ export const About: React.FC = () => {
               <h2>Our Story</h2>
             </div>
             <p>
-              KisanAI was founded by <strong>Abhiram Pulkam</strong> in Karimnagar, Telangana, India. Having watched regional cotton and paddy farmers struggle against unpredictable weather patterns, sudden pest outbreaks, and untracked expenditures, he realized that advanced data tools should not be restricted to large-scale corporations.
+              KisanAI was founded by <strong>Jayanth</strong> in Karimnagar, Telangana, India. Having watched regional cotton and paddy farmers struggle against unpredictable weather patterns, sudden pest outbreaks, and untracked expenditures, he realized that advanced data tools should not be restricted to large-scale corporations.
             </p>
             <p>
               We built KisanAI to bridge this gap. By adapting state-of-the-art computer vision models and localizing them natively into Telugu, Hindi, and English, we empower smallholder farmers to diagnose visual crop blights within seconds, monitor weather indicators, and track every rupee spent.
@@ -146,13 +146,13 @@ export const About: React.FC = () => {
             <div className="exec-avatar-container">
               <img 
                 src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=256" 
-                alt="Founder Abhiram Pulkam" 
+                alt="Founder Jayanth" 
                 className="exec-avatar-img"
               />
             </div>
             <div className="exec-details flex-column">
               <span className="exec-label-txt">Founder & Developer</span>
-              <h2>Abhiram Pulkam</h2>
+              <h2>Jayanth</h2>
               <span className="exec-loc-txt">📍 Karimnagar, Telangana, India</span>
               <div className="exec-divider" />
               <p className="exec-quote">

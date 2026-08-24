@@ -18,7 +18,7 @@ export const PublicFooter: React.FC = () => {
             </NavLink>
             <p className="footer-tagline-text">Smart Agritech Operating System</p>
             <p className="footer-founder-info">
-              Founder: <strong>Abhiram Pulkam</strong><br />
+              Founder: <strong>Jayanth</strong><br />
               Karimnagar, Telangana, India
             </p>
             <div className="footer-socials flex-center">
@@ -80,7 +80,7 @@ export const PublicFooter: React.FC = () => {
             © {new Date().getFullYear()} KisanAI. All rights reserved.
           </p>
           <p className="dev-text flex-center">
-            Built for Bharat with <Heart size={14} className="heart-icon" /> by Abhiram Pulkam.
+            Built for Bharat with <Heart size={14} className="heart-icon" /> by Jayanth.
           </p>
         </div>
       </div>
